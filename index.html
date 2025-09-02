@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ne,Coffee — Portfolio</title>
+  <meta name="description" content="Ne,Coffee | 구혜은 총괄디렉터 포트폴리오">
+  <meta property="og:title" content="Ne,Coffee — Portfolio">
+  <meta property="og:description" content="내 취향과 네 취향이 만나는 특별한 순간">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Adobe 명조 Std","Noto Serif KR","Gowun Batang",serif;
+      background: #f8f5f0 url('bg-texture.png') repeat;
+      color: #4B2E2A;
+      line-height: 1.8;
+      letter-spacing: 0.2px;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    header {
+      text-align: center;
+      padding: 120px 20px;
+      color: #fff;
+      background: url('header.jpg') center/cover no-repeat;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.4);
+    }
+    header h1, header p {
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      font-size: 42px;
+      letter-spacing: 4px;
+      margin: 0;
+    }
+    header p.slogan {
+      font-size: 20px;
+      margin: 20px 0 0;
+      font-style: italic;
+    }
+    header p.role {
+      margin-top: 10px;
+      font-size: 18px;
+    }
+    section {
+      margin-bottom: 60px;
+    }
+    h2 {
+      font-size: 22px;
+      border-bottom: 1px solid rgba(75,46,42,0.4);
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    li { margin: 6px 0; }
+    .links {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .links a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 24px;
+      background: #4B2E2A;
+      color: #f8f5f0;
+      text-decoration: none;
+      font-size: 16px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .links a:hover {
+      background: #2f1d1b;
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 14px;
+      border-top: 1px solid rgba(75,46,42,0.2);
+    }
+    .hidden { display: none; }
+    #toggle-btn {
+      margin-top: 10px;
+      padding: 8px 16px;
+      background: #4B2E2A;
+      color: #f8f5f0;
+      border: none;
+      cursor: pointer;
+    }
+    #toggle-btn:hover {
+      background: #2f1d1b;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>NE,COFFEE</h1>
+    <p class="slogan">“내 취향과 네 취향이<br>만나는 특별한 순간”</p>
+    <p class="role">구혜은 · 총괄디렉터</p>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Contact</h2>
+      <p><strong>구혜은 · 총괄디렉터</strong></p>
+      <p>📞 010.7446.0699</p>
+      <p>✉️ ne.french.coffee@gmail.com</p>
+      <p>📷 <a href="https://instagram.com/ne.coffee_official" target="_blank">@ne.coffee_official</a></p>
+      <p>📍 부산 부산진구 전포대로 186번길 27<br>27, Jeonpo-daero 186beon-gil, Busanjin-gu, Busan, South Korea</p>
+    </section>
+
+    <section class="links">
+      <h2>Links</h2>
+      <a href="https://tally.so/r/wggMZM" target="_blank">샘플 테스트</a>
+      <a href="https://booking.naver.com/booking/6/bizes/1223809" target="_blank">클래스 예약</a>
+      <a href="https://smartstore.naver.com/double1coffee" target="_blank">스마트스토어</a>
+    </section>
+
+    <section>
+      <h2>Awards</h2>
+      <ul>
+        <li>2024 K-Cafe Championship in 부울경 준우승</li>
+        <li>2022 Korea Coffee In Good Spirit 출전</li>
+        <li>2021 GCC Techno Bartender 금상 수상</li>
+        <li>2020 GCC Beverage Creator 금상 수상</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul id="cert-list">
+        <li>SCA CSP Barista Skills Foundation</li>
+        <li>SCA CSP Barista Skills Intermediate</li>
+        <li>SCA CSP Barista Skills Professional</li>
+        <li>GCS Degree</li>
+        <li class="hidden">GCS Techno Barista Instructor</li>
+        <li class="hidden">GCS Techno Barista Lv.3</li>
+        <li class="hidden">GCS Techno Brewing Lv.3</li>
+        <li class="hidden">GCS Techno Barista Lv.2</li>
+        <li class="hidden">GCS Techno Brewing Lv.2</li>
+        <li class="hidden">GCS Techno Roasting Lv.2</li>
+        <li class="hidden">GCS Coffee Classifying Lv.2</li>
+        <li class="hidden">GCS Beverage Creator Lv.2</li>
+        <li class="hidden">GCS Techno Bartender Lv.2</li>
+        <li class="hidden">GCS Techno Barista Lv.1</li>
+        <li class="hidden">GCS Techno Brewing Lv.1</li>
+        <li class="hidden">GCS Techno Roasting Lv.1</li>
+        <li class="hidden">GCS Coffee Classifying Lv.1</li>
+        <li class="hidden">GCS Beverage Creator Lv.1</li>
+        <li class="hidden">GCS Techno Bartender Lv.1</li>
+        <li class="hidden">IBS M12</li>
+        <li class="hidden">IBS M13</li>
+      </ul>
+      <button id="toggle-btn">더보기</button>
+    </section>
+
+    <section>
+      <h2>About Ne,Coffee</h2>
+      <p>커피와 공간으로 취향의 만남과 경험의 확장을 전달합니다.</p>
+      <p>클래스, 컨설팅, 로스팅 그리고 바리스타 활동을 통해 취향 커피의 즐거움을 함께하고 싶습니다.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="y"></span> Ne,Coffee. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    const btn = document.getElementById("toggle-btn");
+    const hiddenItems = document.querySelectorAll("#cert-list .hidden");
+    let expanded = false;
+
+    btn.addEventListener("click", () => {
+      expanded = !expanded;
+      hiddenItems.forEach(item => {
+        item.style.display = expanded ? "list-item" : "none";
+      });
+      btn.textContent = expanded ? "접기" : "더보기";
+    });
+  </script>
+</body>
+</html>
